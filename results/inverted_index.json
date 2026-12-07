@@ -1,0 +1,93 @@
+{
+  "n_docs": 2001,
+  "vocab": 36,
+  "stats": {
+    "map_output_pairs": 42443,
+    "shuffled_pairs": 42439,
+    "spilled_bytes": 0
+  },
+  "df": {
+    "busqueda": 1530,
+    "cache": 864,
+    "cluster": 1955,
+    "combiner": 1064,
+    "consulta": 1482,
+    "datos": 2000,
+    "disco": 1829,
+    "distribuida": 22,
+    "distribuidos": 1987,
+    "documento": 1400,
+    "frecuencia": 1307,
+    "grafo": 799,
+    "hadoop": 1747,
+    "indice": 1627,
+    "invertido": 1,
+    "iterativo": 825,
+    "latencia": 974,
+    "linaje": 897,
+    "mapper": 1012,
+    "mapreduce": 1667,
+    "media": 1326,
+    "memoria": 1910,
+    "modelo": 778,
+    "nodo": 1151,
+    "particion": 1179,
+    "patron": 766,
+    "procesamiento": 21,
+    "reducer": 1062,
+    "rendimiento": 969,
+    "resiliente": 913,
+    "serializacion": 858,
+    "shuffle": 978,
+    "spark": 1774,
+    "tarea": 1121,
+    "termino": 1409,
+    "varianza": 1235
+  },
+  "phrase_hits": [
+    "D00000",
+    "D00097",
+    "D00194",
+    "D00291",
+    "D00388",
+    "D00485",
+    "D00582",
+    "D00679",
+    "D00776",
+    "D00873",
+    "D00970",
+    "D01067",
+    "D01164",
+    "D01261",
+    "D01358",
+    "D01455",
+    "D01552",
+    "D01649",
+    "D01746",
+    "D01843",
+    "D01940",
+    "D99999"
+  ],
+  "top_tfidf": [
+    [
+      "D00097",
+      9.233166116269862
+    ],
+    [
+      "D01552",
+      9.220954682864125
+    ],
+    [
+      "D00194",
+      9.216050802668548
+    ],
+    [
+      "D00970",
+      9.216050802668548
+    ],
+    [
+      "D00000",
+      9.210568731018421
+    ]
+  ]
+}
